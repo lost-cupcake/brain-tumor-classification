@@ -1,0 +1,19 @@
+# Core deep learning
+torch>=2.0
+torchvision>=0.15
+
+# Data, metrics, splitting
+scikit-learn>=1.3
+numpy>=1.24
+
+# Image processing & visualization
+pillow>=10.0
+matplotlib>=3.7
+
+# Backend API
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+
+# Alternative UI
+streamlit>=1.30
